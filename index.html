@@ -9,48 +9,39 @@
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0f0e0c;color:#d8d2c4;line-height:1.8}
 .wrap{max-width:780px;margin:0 auto;padding:0 20px}
-
 header{padding:60px 20px 50px;text-align:center;border-bottom:1px solid #2a2620}
-.logo{width:150px;height:150px;object-fit:contain;margin-bottom:24px;filter:drop-shadow(0 4px 20px rgba(201,169,98,.25))}
-header h1{font-size:26px;letter-spacing:3px;font-weight:600;color:#f0e9d8}
-header .en{font-size:12px;letter-spacing:6px;color:#a08b62;margin-top:10px;text-transform:uppercase}
-header .tag{display:inline-block;margin-top:24px;padding:7px 20px;border:1px solid #c9a962;border-radius:20px;font-size:13px;color:#c9a962;letter-spacing:1px}
-
+.logotext{font-size:42px;font-weight:700;color:#c9a962;letter-spacing:8px;margin-bottom:8px}
+.logoen{font-size:14px;letter-spacing:8px;color:#8a7d62;text-transform:uppercase;margin-bottom:26px}
+header h1{font-size:24px;letter-spacing:2px;font-weight:600;color:#f0e9d8}
+header .tag{display:inline-block;margin-top:22px;padding:7px 20px;border:1px solid #c9a962;border-radius:20px;font-size:13px;color:#c9a962;letter-spacing:1px}
 section{padding:46px 0;border-bottom:1px solid #2a2620}
 section:last-of-type{border-bottom:none}
 h2{font-size:19px;color:#c9a962;letter-spacing:2px;margin-bottom:22px;padding-left:12px;border-left:3px solid #c9a962}
 .lead{font-size:15px;color:#b8b0a0;margin-bottom:16px}
-
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:8px}
-.card{background:#1a1815;border:1px solid #2a2620;border-radius:6px;padding:20px;transition:border-color .3s}
-.card:hover{border-color:#c9a962}
+.card{background:#1a1815;border:1px solid #2a2620;border-radius:6px;padding:20px}
 .card b{display:block;font-size:14px;color:#c9a962;margin-bottom:8px;letter-spacing:1px}
 .card span{font-size:13px;color:#9a9282}
-
 table{width:100%;border-collapse:collapse;font-size:14px}
 td{padding:13px 8px;border-bottom:1px solid #2a2620}
 td:first-child{width:110px;color:#c9a962;font-weight:600}
 td:last-child{color:#c0b8a8}
-
 .qrbox{text-align:center;padding:20px 0}
 .qr{width:220px;height:220px;background:#fff;border-radius:8px;padding:12px;box-shadow:0 6px 30px rgba(201,169,98,.2);display:inline-block}
 .qr img{width:100%;height:100%;object-fit:contain}
 .qrbox p{margin-top:18px;font-size:15px;color:#c0b8a8}
 .qrbox .num{font-size:13px;color:#8a8272;margin-top:4px}
-
 .note{background:#1a1815;border-left:3px solid #c9a962;padding:14px 16px;font-size:13px;color:#9a9282;border-radius:0 4px 4px 0;margin-top:22px}
 footer{border-top:1px solid #2a2620;text-align:center;padding:30px 20px;font-size:12px;color:#6a6252;letter-spacing:1px;line-height:2}
-footer .flogo{width:60px;height:60px;object-fit:contain;margin-bottom:12px;opacity:.5}
-
-@media(max-width:600px){header h1{font-size:21px}.logo{width:120px;height:120px}h2{font-size:17px}td:first-child{width:88px}}
+@media(max-width:600px){header h1{font-size:20px}.logotext{font-size:32px;letter-spacing:5px}h2{font-size:17px}td:first-child{width:88px}}
 </style>
 </head>
 <body>
 
 <header>
-< img class="logo" src="logo.png" alt="哆雨Yamei">
+<div class="logotext">哆雨</div>
+<div class="logoen">Yamei</div>
 <h1>中山市哆雨实业有限公司</h1>
-<div class="en">Duoyu Yamei</div>
 <div class="tag">云阳山林散养 · 产地直供礼盒</div>
 </header>
 
@@ -58,8 +49,8 @@ footer .flogo{width:60px;height:60px;object-fit:contain;margin-bottom:12px;opaci
 
 <section>
 <h2>关于我们</h2>
-<p class="lead">哆雨Yamei 专注于七彩山鸡（环颈雉）山林散养与中高端礼盒定制，自 2006 年起深耕品类，在重庆云阳建有 150 余亩山林散养基地。</p >
-<p class="lead">我们不做低端竞价，只做产地直供的品质礼盒，服务企业团购、商务馈赠与客户答谢场景。</p >
+<p class="lead">哆雨Yamei 专注于七彩山鸡（环颈雉）山林散养与中高端礼盒定制，自 2006 年起深耕品类，在重庆云阳建有 150 余亩山林散养基地。</p>
+<p class="lead">我们不做低端竞价，只做产地直供的品质礼盒，服务企业团购、商务馈赠与客户答谢场景。</p>
 </section>
 
 <section>
@@ -87,16 +78,15 @@ footer .flogo{width:60px;height:60px;object-fit:contain;margin-bottom:12px;opaci
 <section>
 <h2>联系我们</h2>
 <div class="qrbox">
-<div class="qr">< img src="wechat.jpg" alt="微信二维码"></div>
-<p>扫码添加微信 · 获取礼盒方案与报价</p >
-<p class="num">企业团购 / 商务馈赠 / 定制咨询</p >
+<div class="qr"><img src="wechat.jpg" alt="微信二维码"></div>
+<p>扫码添加微信 · 获取礼盒方案与报价</p>
+<p class="num">企业团购 / 商务馈赠 / 定制咨询</p>
 </div>
 </section>
 
 </div>
 
 <footer>
-< img class="flogo" src="logo.png" alt="">
 中山市哆雨实业有限公司 · 哆雨 Yamei<br>
 产地直供 · 品质礼盒
 </footer>
